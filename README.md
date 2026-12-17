@@ -44,12 +44,12 @@ object AboutMe {
             const val DISQUS = "https://disqus.com/by/m4md24"
         }
     }
-    // Sum = 4,080 (Not Repeated)
+    // Sum = 4,082 (Not Repeated)
     object ProblemSolvedCount {
         const val JAVA = 1752
         const val KOTLIN = 535
         const val SQL = 52
-        const val HYPER_SKILL = 1312
+        const val HYPER_SKILL = 1314
         const val PROGRAMMING_ADVICES = 429
     }
 }
